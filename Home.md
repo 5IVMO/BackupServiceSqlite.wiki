@@ -6,15 +6,20 @@ It is a simple android library that can take back up of SQLite database and save
 ## Step 1:
 Import library as a module. See screenshot below for help.
 
- 
+ [[images/Pic1.png]]
+
 ## Step 2:
 In the next step go and select the module and give it a name.
 
+ [[images/Pic2.png]]
+
 ## Step 3:
-Now go to project structure using Ctrl+Alt+Shift+S and select your app, navigate to dependencies tab and click on plus icon and add module dependency (See Screenshot below). In the next screen just click on a module you just added before, that’s it. Now when the gradle sync completed you can use this library. 
+Now go to project structure using Ctrl+Alt+Shift+S and select your app, navigate to dependencies tab and click on plus icon and add module dependency (See Screenshot below). In the next screen just click on a module you just added, that’s it. Now when the gradle sync completed you can use this library. 
+
+ [[images/Pic3.png]]
 
 ## Step 4 (for Backup):
-Params is a model class for parameters you have to create its object first and set its parameters and pass this object to setup Service method. Params have seven fields you must have to set them before passing it to setup service method. See the table below:
+Params is a model class for parameters you have to create its object first and set its parameters and pass this object to setup Service method. Params have seven properties you must have to set them before passing it to setup service method. See the table below:
 
 |Name|	Type|	Description|
 |---|---|---|
